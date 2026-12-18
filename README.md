@@ -111,7 +111,7 @@ py -3 -m venv .venv
 ## Run the integrated pipeline
 
 ```powershell
-.\.venv\Scripts\python.exe .\\main.py
+.\.venv\Scripts\python.exe .\main.py
 ```
 
 ## Generated outputs
