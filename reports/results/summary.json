@@ -1,0 +1,57 @@
+{
+    "project": "ServerPulse",
+    "data_type": "Synthetic educational data",
+    "power_analysis": {
+        "time_unit": "hours",
+        "power_unit": "kW",
+        "energy_unit": "kWh",
+        "record_count": 4,
+        "equally_spaced": true,
+        "missing_indices": [
+            2
+        ],
+        "interpolations": [
+            {
+                "index": 2,
+                "time_h": 2.0,
+                "estimated_power_kw": 2.75,
+                "method": "Linear Interpolation"
+            }
+        ],
+        "estimated_total_energy_kwh": 7.7
+    },
+    "queue_analysis": {
+        "time_unit": "minutes",
+        "queue_unit": "requests",
+        "record_count": 3,
+        "equally_spaced": true,
+        "central_difference_time_min": 5.0,
+        "central_difference_rate": 9.5,
+        "rate_unit": "requests/min"
+    },
+    "ode_model": {
+        "equation": "dQ/dt = -kQ",
+        "scenario_type": "Independent illustrative recovery scenario",
+        "calibrated_from_queue_samples": false,
+        "relationship_to_observed_queue": "Not fitted to sampled queue observations.",
+        "initial_condition": 100.0,
+        "decay_rate_per_minute": 0.2,
+        "forecast_duration_minutes": 10.0,
+        "step_size_minutes": 1.0,
+        "euler_final_queue": 10.737418240000002,
+        "rk4_final_queue": 13.533954843051012,
+        "exact_final_queue": 13.53352832366127
+    },
+    "assumptions": [
+        "Power changes approximately linearly between neighboring observations used for interpolation.",
+        "The ODE is an independent illustrative recovery scenario and is not inferred from sampled queue observations.",
+        "The queue model assumes a fixed decay parameter.",
+        "Power and queue datasets have separate time scales.",
+        "All input measurements are synthetic."
+    ],
+    "limitations": [
+        "Interpolated readings are estimates, not measurements.",
+        "The ODE decay parameter is illustrative and is not estimated from sampled queue data.",
+        "Forecast results are conditional on the model assumptions."
+    ]
+}

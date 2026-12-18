@@ -1,0 +1,4 @@
+start_time_h,end_time_h,power_start_kw,power_end_kw,energy_kwh
+0.0,1.0,2.0,2.4,2.2
+1.0,2.0,2.4,2.75,2.575
+2.0,3.0,2.75,3.1,2.925
