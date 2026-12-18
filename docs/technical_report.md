@@ -151,7 +151,9 @@ For the one-minute analytical comparison interval, the implementation evaluates 
 | 0.25 | 0.0000008892 |
 | 0.10 | 0.0000000222 |
 
-Reducing the step size improves the accuracy of both methods for this decay problem. RK4 converges much more rapidly in this example.## 8. Validation
+Reducing the step size improves the accuracy of both methods for this decay problem. RK4 converges much more rapidly in this example.
+
+## 8. Validation
 
 The automated test suite covers:
 
