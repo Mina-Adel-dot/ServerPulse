@@ -97,21 +97,21 @@ ServerPulse/
 ```powershell
 py -3 -m venv .venv
 
-.\\.venv\\Scripts\\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
 
-.\\.venv\\Scripts\\python.exe -m pip install -e ".[dev,reports]"
+.\.venv\Scripts\python.exe -m pip install -e ".[dev,reports]"
 ```
 
 ## Run tests
 
 ```powershell
-.\\.venv\\Scripts\\python.exe -m pytest -v
+.\.venv\Scripts\python.exe -m pytest -v
 ```
 
 ## Run the integrated pipeline
 
 ```powershell
-.\\.venv\\Scripts\\python.exe .\\main.py
+.\.venv\Scripts\python.exe .\\main.py
 ```
 
 ## Generated outputs
